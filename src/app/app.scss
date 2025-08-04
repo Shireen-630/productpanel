@@ -1,0 +1,95 @@
+// .expensive {
+//   color: blue;
+//   font-weight: bold;
+// }
+---------------------------
+h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  font-family: 'Poppins', sans-serif;
+
+  // Gradient text color
+  background: linear-gradient(90deg, #ff8a00, #e52e71, #9b00ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  width: 280px;
+
+  div {
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+
+    &:hover {
+      transform: translateY(-6px) scale(1.02);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    &.expensive:nth-child(1) {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+    }
+
+    &.expensive:nth-child(2) {
+      background: linear-gradient(135deg, #ff6a00, #ee0979);
+    }
+
+    &.expensive:nth-child(3) {
+      background: linear-gradient(135deg, #00b09b, #96c93d);
+    }
+
+    &.expensive:nth-child(4) {
+      background: linear-gradient(135deg, #ff5f6d, #ffc371);
+    }
+
+    &.expensive:nth-child(5) {
+      background: linear-gradient(135deg, #36d1dc, #5b86e5);
+    }
+
+    &:not(.expensive) {
+      background: linear-gradient(135deg, #bdbdbd, #e0e0e0);
+      color: #333;
+    }
+
+    button {
+      margin-top: 12px;
+      background-color: rgba(255, 255, 255, 0.2);
+      border: 1px solid #fff;
+      padding: 6px 12px;
+      border-radius: 8px;
+      color: #fff;
+      font-weight: bold;
+      transition: background-color 0.2s ease-in-out;
+
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.4);
+      }
+    }
+
+    p {
+      margin-top: 10px;
+      font-size: 0.9rem;
+      color: #f0f0f0;
+    }
+  }
+}

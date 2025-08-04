@@ -13,7 +13,7 @@ h2 {
   // Gradient text color
   background: linear-gradient(90deg, #ff8a00, #e52e71, #9b00ff);
   -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  -webkit-text-fill-color: rgba(0, 0, 0, 0.1);
   background-clip: text;
   color: transparent;
 
